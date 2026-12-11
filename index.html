@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="ABE DETAILS provides premium mobile auto detailing, paint correction, ceramic coating, semi-truck and RV detailing throughout Orange County and the Inland Empire. Free estimates.">
+  <title>ABE DETAILS | Premium Mobile Detailing</title>
+  <style>
+    :root{--bg:#090909;--panel:#121212;--panel2:#191919;--gold:#d6ad58;--gold2:#f0d18b;--muted:#aaa49a;--white:#f7f5f0;--line:rgba(214,173,88,.22);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{color:var(--gold);font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.gold{color:var(--gold)}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:1.3rem;font-weight:900;letter-spacing:.13em}.brand span{color:var(--gold)}.navlinks{display:flex;align-items:center;gap:28px;color:#d0ccc4;font-size:.9rem}.navlinks a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:3px;background:var(--gold);color:#100e09;font-weight:850;font-size:.9rem;border:1px solid var(--gold);transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--gold)}.btn.outline:hover{background:rgba(214,173,88,.1)}
+    .hero{position:relative;overflow:hidden;min-height:650px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 45%,rgba(214,173,88,.14),transparent 34%),linear-gradient(110deg,#090909 10%,#111 62%,#17140e)}
+    .hero:after{content:"";position:absolute;right:-9%;top:10%;width:58%;height:80%;border:1px solid rgba(214,173,88,.16);border-radius:50%;transform:rotate(-18deg);box-shadow:0 0 0 35px rgba(214,173,88,.025),0 0 0 70px rgba(214,173,88,.02)}
+    .hero-inner{position:relative;z-index:1;padding:95px 0;max-width:690px}.hero h1{font-size:clamp(3rem,7vw,6rem);line-height:.98;letter-spacing:-.055em;margin:18px 0 24px;font-weight:950}.hero h1 span{color:var(--gold)}.hero p{max-width:560px;color:#c4c0b8;font-size:1.08rem;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:38px;color:#aaa49a;font-size:.84rem;letter-spacing:.04em}.hero-note b{color:var(--gold);font-weight:700}
+    section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.04em;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.service{background:linear-gradient(145deg,#171717,#101010);border:1px solid rgba(255,255,255,.08);padding:25px 22px;min-height:190px;transition:.2s}.service:hover{border-color:var(--gold);transform:translateY(-3px)}.service .num{font-size:.75rem;color:var(--gold);letter-spacing:.16em}.service h3{font-size:1.08rem;margin:19px 0 8px}.service p{font-size:.88rem;color:var(--muted);margin:0}
+    .feature{background:#111;border-block:1px solid rgba(255,255,255,.07)}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.feature-art{min-height:350px;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse,rgba(214,173,88,.15),transparent 62%),#0b0b0b;border:1px solid var(--line);overflow:hidden}.feature-art:before,.feature-art:after{content:"";position:absolute;width:72%;height:42%;border:2px solid rgba(214,173,88,.5);border-radius:55% 45% 18% 18%;transform:skewX(-12deg)}.feature-art:after{width:48%;height:26%;border-color:rgba(255,255,255,.16);transform:translateY(30px) skewX(-12deg)}.feature-mark{position:relative;z-index:1;font-size:1rem;letter-spacing:.35em;font-weight:900;color:var(--gold);text-shadow:0 3px 25px #000}.checks{list-style:none;padding:0;margin:25px 0;display:grid;gap:12px;color:#d2cec6}.checks li:before{content:"✦";color:var(--gold);margin-right:12px}
+    .areas{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.area-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chip{border:1px solid var(--line);padding:9px 14px;color:#e2d6bd;font-size:.9rem}.estimate{background:linear-gradient(145deg,#1a1710,#111);border:1px solid var(--line);padding:30px}.estimate h3{font-size:1.5rem;margin:0 0 8px}.estimate p{color:var(--muted);margin:0 0 20px}
+    .contact{background:#111;border-top:1px solid rgba(255,255,255,.07)}.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px}.contact-links{display:grid;gap:13px;margin-top:26px}.contact-link{padding:15px 17px;border:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:15px}.contact-link span:first-child{color:var(--muted)}.contact-link strong{color:var(--gold)}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:#171717;border:1px solid rgba(255,255,255,.08);padding:25px}label{display:grid;gap:6px;color:#d7d2c8;font-size:.85rem}input,select,textarea{width:100%;background:#0c0c0c;border:1px solid #37332b;color:white;border-radius:2px;padding:12px;font:inherit}input:focus,select:focus,textarea:focus{outline:1px solid var(--gold);border-color:var(--gold)}.full{grid-column:1/-1}textarea{min-height:90px;resize:vertical}.form-help{font-size:.78rem;color:var(--muted);margin:0}.form-status{grid-column:1/-1;color:var(--gold);font-size:.88rem;min-height:1.4em}
+    footer{padding:27px 0;color:#888276;font-size:.82rem;border-top:1px solid rgba(255,255,255,.07)}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobile-cta{display:none}
+    @media(max-width:850px){.services{grid-template-columns:repeat(2,1fr)}.feature-grid,.areas,.contact-grid{grid-template-columns:1fr}.feature-art{min-height:260px}.hero{min-height:590px}.navlinks{gap:14px}.navlinks a:not(.btn){display:none}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:66px}.brand{font-size:1.08rem}.navlinks .btn{padding:10px 13px;font-size:.8rem}.hero-inner{padding:75px 0}.hero h1{font-size:3.45rem}.hero p{font-size:1rem}.actions .btn{width:100%}section{padding:67px 0}.services{grid-template-columns:1fr}.service{min-height:0}.service h3{margin-top:12px}.estimate{padding:24px}form{grid-template-columns:1fr;padding:18px}.full{grid-column:auto}.form-status{grid-column:auto}.foot{display:grid}.mobile-cta{display:flex;position:fixed;z-index:20;bottom:0;left:0;right:0;padding:10px 14px;background:rgba(9,9,9,.96);border-top:1px solid var(--line);gap:10px}.mobile-cta .btn{flex:1;padding:11px 8px;font-size:.82rem}footer{padding-bottom:85px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="ABE DETAILS home">ABE <span>DETAILS</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#areas">Service Area</a><a href="#contact">Contact</a>
+      <a class="btn" href="tel:+19495289614">Call Now</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">Premium mobile detailing · Southern California</div>
+      <h1>DETAILING<br>WITHOUT<br><span>COMPROMISE.</span></h1>
+      <p>Professional mobile detailing that brings out the best in every vehicle. From daily drivers to semi-trucks and RVs, we come to you.</p>
+      <div class="actions"><a class="btn" href="#contact">GET A FREE ESTIMATE <span>↗</span></a><a class="btn outline" href="sms:+19495289614">TEXT ABE DETAILS</a></div>
+      <div class="hero-note"><b>CAR · TRUCK · SEMI-TRUCK · RV</b> &nbsp;|&nbsp; Orange County &amp; Inland Empire</div>
+    </div></div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>THE RIGHT DETAIL.<br><span class="gold">EVERY TIME.</span></h2><p>Quality-focused care for the interior, exterior, and finish of your vehicle. Every service can be tailored to your vehicle's condition and needs.</p></div>
+      <div class="services">
+        <article class="service"><div class="num">01 / INTERIOR</div><h3>Full Interior Detailing</h3><p>A thorough refresh of interior surfaces, touchpoints, and overall cabin appearance.</p></article>
+        <article class="service"><div class="num">02 / EXTERIOR</div><h3>Full Exterior Detailing</h3><p>Exterior wash and detail focused on a clean finish and crisp presentation.</p></article>
+        <article class="service"><div class="num">03 / COMPLETE</div><h3>Interior &amp; Exterior Package</h3><p>A complete inside-and-out detail for a refreshed vehicle from every angle.</p></article>
+        <article class="service"><div class="num">04 / DEEP CLEAN</div><h3>Deep Interior Cleaning</h3><p>Extra attention for built-up dirt, upholstery, carpets, and hard-to-reach areas.</p></article>
+        <article class="service"><div class="num">05 / PAINT</div><h3>Paint Correction</h3><p>Machine polishing to improve gloss and reduce the appearance of paint imperfections.</p></article>
+        <article class="service"><div class="num">06 / PROTECTION</div><h3>Ceramic Coating</h3><p>Durable paint protection designed to add gloss and make maintenance easier.</p></article>
+        <article class="service"><div class="num">07 / COMMERCIAL</div><h3>Semi-Truck Detailing</h3><p>Interior and exterior detailing for working trucks and commercial fleets.</p></article>
+        <article class="service"><div class="num">08 / LARGE VEHICLES</div><h3>RV Detailing</h3><p>Mobile detailing for recreational vehicles, with service tailored to size and condition.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="wrap feature-grid">
+      <div class="feature-art" aria-label="ABE DETAILS premium detailing graphic"><div class="feature-mark">ABE DETAILS</div></div>
+      <div><div class="eyebrow">Convenience meets quality</div><h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:12px 0">WE BRING THE DETAIL SHOP <span class="gold">TO YOU.</span></h2><p style="color:var(--muted)">Skip the wait and keep your day moving. ABE DETAILS is a mobile detailing service focused on careful work, professional results, and convenient service at your location.</p>
+        <ul class="checks"><li>Mobile service at your home or workplace</li><li>Options for cars, trucks, semi-trucks, and RVs</li><li>Free estimates with no public fixed-price list</li></ul>
+        <a class="btn" href="#contact">REQUEST YOUR ESTIMATE ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <div class="wrap areas">
+      <div><div class="eyebrow">Where we travel</div><h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:12px 0">MOBILE DETAILING<br><span class="gold">IN YOUR AREA.</span></h2><p style="color:var(--muted)">Serving customers across Orange County and the Inland Empire. Contact us with your city and vehicle location to confirm availability.</p>
+        <div class="area-list"><span class="chip">Santa Ana</span><span class="chip">Anaheim</span><span class="chip">Irvine</span><span class="chip">Orange County</span><span class="chip">Inland Empire</span></div>
+      </div>
+      <aside class="estimate"><div class="eyebrow">Straightforward pricing</div><h3>FREE ESTIMATES.<br><span class="gold">PERSONALIZED SERVICE.</span></h3><p>Pricing depends on vehicle size, condition, and the service you need. Reach out for a quote made for your vehicle.</p><a class="btn" href="#contact">CONTACT FOR PRICING</a></aside>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="eyebrow">Let's get your vehicle looking its best</div><h2 style="font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:12px 0">GET YOUR<br><span class="gold">FREE ESTIMATE.</span></h2><p style="color:var(--muted)">Tell us a little about your vehicle and what you're looking for. We'll help you find the right service.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="tel:+19495289614"><span>Call us</span><strong>949-528-9614 ↗</strong></a>
+          <a class="contact-link" href="sms:+19495289614"><span>Text us</span><strong>949-528-9614 ↗</strong></a>
+          <a class="contact-link" href="https://www.instagram.com/abe_details/" target="_blank" rel="noopener"><span>Instagram</span><strong>@abe_details ↗</strong></a>
+        </div>
+      </div>
+      <form id="quoteForm">
+        <label>Your name<input name="name" autocomplete="name" required placeholder="Name"></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="Your number"></label>
+        <label>Vehicle type<select name="vehicle" required><option value="">Select vehicle</option><option>Car</option><option>Truck</option><option>Semi-truck</option><option>RV</option><option>Other</option></select></label>
+        <label>Service requested<select name="service" required><option value="">Select a service</option><option>Full Interior Detailing</option><option>Full Exterior Detailing</option><option>Interior & Exterior Package</option><option>Deep Interior Cleaning</option><option>Paint Correction</option><option>Ceramic Coating</option><option>Semi-Truck Detailing</option><option>RV Detailing</option><option>Not sure yet</option></select></label>
+        <label class="full">City<input name="city" required placeholder="Where is the vehicle located?"></label>
+        <label class="full">Anything else we should know? (optional)<textarea name="details" placeholder="Vehicle year/make/model, condition, or preferred timing"></textarea></label>
+        <p class="form-help full">When you submit, your messaging app will open with your quote details ready to send. You can attach vehicle photos to that message before sending.</p>
+        <button class="btn full" type="submit">SEND QUOTE REQUEST ↗</button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:#eee;letter-spacing:.12em">ABE <span class="gold">DETAILS</span></strong><br>Premium mobile detailing</div><div>Santa Ana · Anaheim · Irvine · Orange County · Inland Empire</div><div>© <span id="year"></span> ABE DETAILS. All rights reserved.</div></div></footer>
+<div class="mobile-cta"><a class="btn" href="tel:+19495289614">CALL NOW</a><a class="btn outline" href="sms:+19495289614">TEXT FOR A QUOTE</a></div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('quoteForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const data = new FormData(this);
+    const message = [
+      'Hi ABE DETAILS! I would like a free estimate.',
+      'Name: ' + data.get('name'),
+      'Phone: ' + data.get('phone'),
+      'Vehicle: ' + data.get('vehicle'),
+      'Service: ' + data.get('service'),
+      'City: ' + data.get('city'),
+      'Details: ' + (data.get('details') || 'None')
+    ].join('\n');
+    document.getElementById('formStatus').textContent = 'Your text message is ready. Attach any vehicle photos, then press Send.';
+    window.location.href = 'sms:+19495289614?&body=' + encodeURIComponent(message);
+  });
+</script>
+</body>
+</html>
